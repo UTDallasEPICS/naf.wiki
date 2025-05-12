@@ -17,7 +17,7 @@
 Enricher is supposed to find missing information about NAF alumni that are already in their database.
 
 ---
-# What has been done so far
+#  What has been done so far
 
 - Successfully finds the person of interest in Crawler and Analyzer table-
 - Is able to search for the POI on LinkedIn and retreives the Linkedin profile link
