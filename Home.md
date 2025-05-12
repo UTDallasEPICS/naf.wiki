@@ -54,6 +54,6 @@ Updates and enriches information on individuals already present in the NAF datab
 Each component has a dedicated wiki page.  
 If you’d like to dive deeper into how they work, learn how to set them up, or run them locally, check out the respective component's documentation:
 
-- [Crawler Wiki](./crawler.md)
-- [Analyzer Wiki](./analyzer.md)
-- [Enricher Wiki](./enricher.md)
+- [Crawler Wiki](Crawler)
+- [Analyzer Wiki](Analyzer)
+- [Enricher Wiki](Enricher)
