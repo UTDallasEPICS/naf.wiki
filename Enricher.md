@@ -1,7 +1,5 @@
 # 📝 Enricher
 
-
-
 ---
 
 ## 📌 Table of Contents
@@ -25,7 +23,7 @@ Enricher is supposed to find missing information about NAF alumni that are alrea
 
 Successfully finds the person of interest in Crawler and Analyzer table
 Is able to search for the POI on LinkedIn and retreives the Linkedin profile link
-Is able to save the HTML version of the Linkedin profiles in a file and store the name and profile URL in the database. 
+Is able to convert the HTML version of the Linkedin profiles to json in a file and store the information in the database. 
 
 ---
 ## 🛠️ How to run it
@@ -36,7 +34,7 @@ Step-by-step guide to set up the project locally.
 #Run the typescript file
 
 npx ts-node enricher.ts 
-
+```
 # Install dependencies
 
 npm install
