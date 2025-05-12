@@ -1,20 +1,18 @@
 # 📝 Enricher
 
 ---
-
 ## 📌 Table of Contents
 
-1. [Overview](#overview)
-2. [What has been done so far](#What has been done so far)
-3. [Installation](#installation)
-4. [Architecture](#architecture)
-5. [Modules / Features](#modules--features)
-6. [Contributing](#contributing)
-7. [License](#license)
+1. [Overview](#-overview)
+2. [What has been done so far](#what-has-been-done-so-far)
+3. [How to run it](#-how-to-run-it)
+4. [What can the component do as of now](#what-can-the-component-do-as-of-now)
+5. [How does the component work](#how-does-the-component-work)
+6. [What needs to be done](#what-needs-to-be-done)
 
 ---
 
-## 📖 Overview
+# 📖 Overview
 
 Enricher is supposed to find missing information about NAF alumni that are already in their database.
 
@@ -26,7 +24,7 @@ Is able to search for the POI on LinkedIn and retreives the Linkedin profile lin
 Is able to convert the HTML version of the Linkedin profiles to json in a file and store the information in the database. 
 
 ---
-## 🛠️ How to run it
+# 🛠️ How to run it
 
 Step-by-step guide to set up the project locally.
 
@@ -37,7 +35,6 @@ npx ts-node enricher.ts
 # Install dependencies
 
 ```bash
-# 
 npm install 
 npm install selenium-webdriver chromedriver pg dotenv cheerio
 
